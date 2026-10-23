@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#161b19"><meta name="description" content="走进贾明洁的个人办公室，探索她的设计、品牌与内容经历。"><title>贾明洁 · 一间关于我的房间</title><link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script></head>
+<body>
+<main id="experience">
+<div id="scene" aria-label="可探索的三维办公室"></div><div class="vignette"></div><div id="markers"></div>
+<header><a class="brand" href="#" id="brand"><span class="brand-mark">J<span>m.</span></span><span>贾明洁<span class="brand-sub">PERSONAL ARCHIVE</span></span></a><div class="top-right"><span class="live"><i></i> 欢迎来访</span><button id="quick">直接阅读简历 ↗</button></div></header>
+<section id="intro"><p class="eyebrow"><span></span> THE ROOM OF JIAMINGJIE</p><h1>关于我的线索，<br>都在这间<span>房间里。</span></h1><p class="intro-copy">我是贾明洁。<br>从视觉设计，到品牌与内容。<br>推开门，慢慢认识我。</p><button class="primary" id="start">开始探索 <span>↗</span></button><p class="small-hint">约 3 分钟 · 5 件物品 · 一个真实的我</p></section>
+<div id="loading"><span class="loading-ring"></span><span id="load-text">正在布置房间…</span></div>
+<div class="room-caption"><span>01 / THE OFFICE</span><p>一间关于我的房间</p><small>点击光点，发现物件背后的故事</small></div>
+<div class="scene-tools"><button id="home" aria-label="回到房间全景" title="回到全景">⌂</button><button id="hints" aria-label="隐藏物件提示" title="物件提示" aria-pressed="true">◉</button><button id="motion" aria-label="减少运镜" title="减少运镜" aria-pressed="false">↝</button></div>
+<nav class="inventory" aria-label="探索物件"><div class="inventory-title"><span>探索手记</span><small id="progress">00 / 05</small></div><div id="items"></div><div class="inventory-end"><span id="progress-label">收集关于我的五块拼图</span><div class="progress-track"><i id="progress-fill"></i></div></div></nav>
+<footer><span>JIAMINGJIE © 2026</span><span>拖动环顾 · 点击探索 · <kbd>Esc</kbd> 返回</span><span>交互原型 / VOL. 01</span></footer>
+<div id="toast" role="status"></div>
+<aside id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden><button id="close" aria-label="关闭资料">✕</button><div id="panel-content"></div></aside>
+</main>
+<noscript>请启用 JavaScript 以探索办公室。邮箱：1572074287@qq.com。</noscript>
+<script type="module" src="app.js"></script>
+</body></html>
