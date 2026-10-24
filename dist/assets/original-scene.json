@@ -1,0 +1,2238 @@
+{
+  "lights": [
+    {
+      "name": "Sun",
+      "type": "SUN",
+      "position": [
+        -0.049772799015045166,
+        4.0165791511535645,
+        1.60044527053833
+      ],
+      "direction": [
+        0.22500181198120117,
+        -0.5686767101287842,
+        -0.7911896109580994
+      ],
+      "energy": 5.0,
+      "color": [
+        0.7987769246101379,
+        0.8466206789016724,
+        1.0
+      ],
+      "size": 0,
+      "radius": 0.125,
+      "hidden": false
+    },
+    {
+      "name": "DeskLampA",
+      "type": "POINT",
+      "position": [
+        2.1943883895874023,
+        1.1535773277282715,
+        -6.553081035614014
+      ],
+      "direction": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "energy": 50.0,
+      "color": [
+        1.0,
+        0.5906188488006592,
+        0.37626227736473083
+      ],
+      "size": 0,
+      "radius": 0.25,
+      "hidden": false
+    },
+    {
+      "name": "Envi_Light",
+      "type": "AREA",
+      "position": [
+        -0.03981971740722656,
+        4.148545265197754,
+        -3.6914472579956055
+      ],
+      "direction": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "energy": 78.5398178100586,
+      "color": [
+        0.6151807904243469,
+        0.11146465688943863,
+        0.0
+      ],
+      "size": 0.25,
+      "radius": 0.25,
+      "hidden": false
+    },
+    {
+      "name": "DeskLampB",
+      "type": "POINT",
+      "position": [
+        -1.0139234066009521,
+        1.3596466779708862,
+        -1.1022162437438965
+      ],
+      "direction": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "energy": 50.0,
+      "color": [
+        1.0,
+        0.5911133289337158,
+        0.3774608075618744
+      ],
+      "size": 0,
+      "radius": 0.25,
+      "hidden": false
+    }
+  ],
+  "camera": {
+    "position": [
+      1.5978984832763672,
+      1.1378825902938843,
+      -7.237409591674805
+    ],
+    "direction": [
+      -0.24443760514259338,
+      -0.06373336166143417,
+      0.9675683975219727
+    ],
+    "fov": 0.8950399160385132
+  },
+  "materials": {
+    "Dots Stroke": {
+      "shadowTransparent": false,
+      "roughness": 0.4000000059604645,
+      "metalness": 0.0
+    },
+    "LightBlock": {
+      "shadowTransparent": false,
+      "roughness": 1.0,
+      "metalness": 0.0
+    },
+    "material_0": {
+      "shadowTransparent": false,
+      "roughness": 1.0,
+      "metalness": 0.6499999761581421
+    },
+    "material_0.001": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "material_0.003": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.4909090995788574
+    },
+    "material_0.004": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.10000000149011612
+    },
+    "material_0.009": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "material_1.003": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.009999999776482582
+    },
+    "MT_Furn_Chair01": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "MT_Furn_Chair03": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "MT_Furn_ChairProOffice01": {
+      "shadowTransparent": false,
+      "roughness": 0.30000001192092896,
+      "metalness": 0.0
+    },
+    "MT_Furn_DeskProOffice02": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "MT_Furn_ExecutiveSeat01": {
+      "shadowTransparent": false,
+      "roughness": 0.30000001192092896,
+      "metalness": 0.10000000149011612
+    },
+    "MT_L_Cop01_Body": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "MT_L_Cop01_Eye": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "MT_L_Cop01_Head": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "MT_L_Principal01_Body": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "MT_L_Principal01_Eyes": {
+      "shadowTransparent": false,
+      "roughness": 0.0,
+      "metalness": 0.15454545617103577
+    },
+    "MT_L_Principal01_Head": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "MT_Nat_BirchTree01_Wind": {
+      "shadowTransparent": false,
+      "roughness": 1.0,
+      "metalness": 0.0
+    },
+    "MT_Nat_BirchTree01B_Wind": {
+      "shadowTransparent": false,
+      "roughness": 1.0,
+      "metalness": 0.0
+    },
+    "MT_Nat_SpruceTree01_Wind": {
+      "shadowTransparent": false,
+      "roughness": 1.0,
+      "metalness": 0.0
+    },
+    "MT_Nat_SpruceTree01B_Wind": {
+      "shadowTransparent": false,
+      "roughness": 1.0,
+      "metalness": 0.0
+    },
+    "MT_WhatIf_Eyelashes": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Acc_Agenda01": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Acc_Books01": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Acc_BooksOld": {
+      "shadowTransparent": false,
+      "roughness": 0.30000001192092896,
+      "metalness": 0.0
+    },
+    "ST_Acc_CardBox01B": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Acc_CardBox03": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Acc_CurtainRods01": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Acc_DeskBlotter01": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Acc_FileFolder01": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Acc_FileMess02": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.10000000149011612
+    },
+    "ST_Acc_FileMess03": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.10000000149011612
+    },
+    "ST_Acc_Globe01_A": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Acc_Globe01_B": {
+      "shadowTransparent": false,
+      "roughness": 0.30000001192092896,
+      "metalness": 0.5
+    },
+    "ST_Acc_Notes": {
+      "shadowTransparent": false,
+      "roughness": 1.0,
+      "metalness": 0.0
+    },
+    "ST_Acc_PencilJar01": {
+      "shadowTransparent": false,
+      "roughness": 0.23636364936828613,
+      "metalness": 0.0
+    },
+    "ST_Acc_Pencils": {
+      "shadowTransparent": false,
+      "roughness": 0.4000000059604645,
+      "metalness": 0.0
+    },
+    "ST_Acc_PhotoFile01": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Acc_RingBinder01": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Acc_RingBinder04": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Acc_RingBinder04B": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Acc_ShoesBox01": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Acc_ShoesBox01B": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Acc_ShoppingBag01": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Acc_Trashcan01": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.4681817889213562
+    },
+    "ST_Acc_Vase01": {
+      "shadowTransparent": false,
+      "roughness": 0.4000000059604645,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame04": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame05_A": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame05_B": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame06_A": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame06_B": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame06_C": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame07_A": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame07_B": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame07_C": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame07_D": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Frame07_E": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Deco_Plant01": {
+      "shadowTransparent": false,
+      "roughness": 0.26818180084228516,
+      "metalness": 0.0
+    },
+    "ST_Deco_Plant04B_A": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Deco_Plant04B_B": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Deco_StuffedBird01": {
+      "shadowTransparent": false,
+      "roughness": 0.15454545617103577,
+      "metalness": 0.6409091353416443
+    },
+    "ST_Deco_Trophies": {
+      "shadowTransparent": false,
+      "roughness": 0.1846846640110016,
+      "metalness": 0.5
+    },
+    "ST_Deco_Vase02": {
+      "shadowTransparent": false,
+      "roughness": 0.4000000059604645,
+      "metalness": 0.0
+    },
+    "ST_Deco_Vases": {
+      "shadowTransparent": false,
+      "roughness": 0.10000000149011612,
+      "metalness": 0.10000000149011612
+    },
+    "ST_Fab_Carpet01": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Fab_Carpet01.001": {
+      "shadowTransparent": false,
+      "roughness": 0.800000011920929,
+      "metalness": 0.0
+    },
+    "ST_Fab_Carpet01.002": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Fab_Curtain04": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Fab_Curtain07": {
+      "shadowTransparent": true,
+      "roughness": 1.0,
+      "metalness": 0.0
+    },
+    "ST_Food_BottleWhisky01": {
+      "shadowTransparent": false,
+      "roughness": 0.10000000149011612,
+      "metalness": 0.5
+    },
+    "ST_Food_CoffeeCup02": {
+      "shadowTransparent": false,
+      "roughness": 0.0,
+      "metalness": 0.0
+    },
+    "ST_Food_Glass01": {
+      "shadowTransparent": false,
+      "roughness": 0.0,
+      "metalness": 0.41363635659217834
+    },
+    "ST_Food_SodaCan01A": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Food_WhiskyGlass01B": {
+      "shadowTransparent": false,
+      "roughness": 0.10000000149011612,
+      "metalness": 0.8999999761581421
+    },
+    "ST_Furn_CoatRack02": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.20000000298023224
+    },
+    "ST_Furn_DeskProOffice01": {
+      "shadowTransparent": false,
+      "roughness": 0.4000000059604645,
+      "metalness": 0.0
+    },
+    "ST_Furn_FileCabinet01B": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.800000011920929
+    },
+    "ST_Furn_Living01": {
+      "shadowTransparent": false,
+      "roughness": 0.30000001192092896,
+      "metalness": 0.10000000149011612
+    },
+    "ST_Light_BedSideLamp01": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Light_BedSideLamp01_EMMI": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Light_CampusLampPost01": {
+      "shadowTransparent": false,
+      "roughness": 0.30000001192092896,
+      "metalness": 0.5
+    },
+    "ST_Light_CampusLampPost01_Emmi": {
+      "shadowTransparent": false
+    },
+    "ST_Light_LampDesk03": {
+      "shadowTransparent": false,
+      "roughness": 0.3136363625526428,
+      "metalness": 0.5272727012634277
+    },
+    "ST_Light_LampDesk03_EMMI": {
+      "shadowTransparent": true,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Papers_CarRepairBill01": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Papers_Folders": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Papers_GrantPetition01": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Papers_GrantPetition01_B": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Papers_KateFiles01_A": {
+      "shadowTransparent": false,
+      "roughness": 0.4000000059604645,
+      "metalness": 0.0
+    },
+    "ST_Papers_KateFiles01_B": {
+      "shadowTransparent": false,
+      "roughness": 0.4000000059604645,
+      "metalness": 0.0
+    },
+    "ST_Papers_ScienceBook01": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Papers_SurvivalBook01": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Papers_TeachersMailBox": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Papers_WomensMagazine04": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Pipe_ElectricBoxWire01": {
+      "shadowTransparent": false,
+      "roughness": 0.30000001192092896,
+      "metalness": 0.0
+    },
+    "ST_Post_PaperStack01D": {
+      "shadowTransparent": false,
+      "roughness": 0.6000000238418579,
+      "metalness": 0.0
+    },
+    "ST_Tech_BathRoomVentil01": {
+      "shadowTransparent": false,
+      "roughness": 0.30000001192092896,
+      "metalness": 0.0
+    },
+    "ST_Tech_Clim01": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Tech_Clim02": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "ST_Tech_ComputerKeyboard01": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Tech_ComputerScreen01_A": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Tech_ComputerScreen01_B": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Tech_ComputerTower01": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Tech_DVD01B": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.5772727131843567
+    },
+    "ST_Tech_ElectricCableProOffice01": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Tech_FireDetector01": {
+      "shadowTransparent": false,
+      "roughness": 0.30000001192092896,
+      "metalness": 0.0
+    },
+    "ST_Tech_Phone01": {
+      "shadowTransparent": false,
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "ST_Tech_Printer01": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.20000000298023224
+    },
+    "ST_Tech_Tablet01C": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.10000000149011612
+    },
+    "ST_Tech_USSocket02": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "TX_Shaders_Glass": {
+      "shadowTransparent": false,
+      "roughness": 0.13513514399528503,
+      "metalness": 1.0
+    },
+    "TX_Walls_ClassRoomWood01_A": {
+      "shadowTransparent": false,
+      "roughness": 0.30000001192092896,
+      "metalness": 0.0
+    },
+    "TX_Walls_ClassRoomWood01_B": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "TX_Walls_Standard03": {
+      "shadowTransparent": false,
+      "roughness": 0.20000000298023224,
+      "metalness": 0.0
+    },
+    "TX_Win_Glass02": {
+      "shadowTransparent": false,
+      "roughness": 0.2772727310657501,
+      "metalness": 0.48181816935539246
+    }
+  },
+  "objects": {
+    "Cube": {
+      "hideRender": false,
+      "materials": [
+        "LightBlock"
+      ]
+    },
+    "CH_L_Principal01.mo": {
+      "hideRender": false,
+      "materials": [
+        "MT_L_Principal01_Head",
+        "MT_L_Principal01_Eyes",
+        "MT_L_Principal01_Body",
+        "MT_WhatIf_Eyelashes"
+      ]
+    },
+    "CH_L_Cop01.mo": {
+      "hideRender": false,
+      "materials": [
+        "MT_L_Cop01_Body",
+        "MT_L_Cop01_Eye",
+        "MT_L_Cop01_Head",
+        "MT_WhatIf_Eyelashes"
+      ]
+    },
+    "ST_Light_CampusLampPost01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Light_CampusLampPost01",
+        "ST_Light_CampusLampPost01_Emmi"
+      ]
+    },
+    "ST_Nat_SpruceTree02.mo": {
+      "hideRender": false,
+      "materials": [
+        "MT_Nat_SpruceTree01_Wind",
+        "MT_Nat_SpruceTree01B_Wind"
+      ]
+    },
+    "ST_Nat_BirchTree02.mo": {
+      "hideRender": false,
+      "materials": [
+        "MT_Nat_BirchTree01_Wind",
+        "MT_Nat_BirchTree01B_Wind"
+      ]
+    },
+    "ST_Light_CampusLampPost01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Light_CampusLampPost01",
+        "ST_Light_CampusLampPost01_Emmi"
+      ]
+    },
+    "ST_Light_CampusLampPost01.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Light_CampusLampPost01",
+        "ST_Light_CampusLampPost01_Emmi"
+      ]
+    },
+    "ST_Light_CampusLampPost01.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "ST_Light_CampusLampPost01",
+        "ST_Light_CampusLampPost01_Emmi"
+      ]
+    },
+    "ST_Light_CampusLampPost01.mo.004": {
+      "hideRender": false,
+      "materials": [
+        "ST_Light_CampusLampPost01",
+        "ST_Light_CampusLampPost01_Emmi"
+      ]
+    },
+    "ST_Ground_CampusEmbankment01.mo": {
+      "hideRender": false,
+      "materials": [
+        "material_0"
+      ]
+    },
+    "ST_Nat_SpruceTree02.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "MT_Nat_SpruceTree01_Wind",
+        "MT_Nat_SpruceTree01B_Wind"
+      ]
+    },
+    "ST_Nat_SpruceTree02.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "MT_Nat_SpruceTree01_Wind",
+        "MT_Nat_SpruceTree01B_Wind"
+      ]
+    },
+    "ST_Walls_ClassRoomWin01B.mo": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B",
+        "TX_Win_Glass02",
+        "TX_Shaders_Glass"
+      ]
+    },
+    "ST_Walls_ClassRoom04.mo": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B",
+        "TX_Win_Glass02",
+        "TX_Shaders_Glass"
+      ]
+    },
+    "ST_Walls_ClassRoom07.mo": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Walls_ClassRoom08.mo": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Walls_ClassRoom09.mo": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Walls_ClassRoomAngle01.mo": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_A"
+      ]
+    },
+    "ST_Walls_HighCorridorDoor02B.mo": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Walls_ClassRoom07.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Walls_ClassRoomAngle01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_A"
+      ]
+    },
+    "ST_Walls_ClassRoom07.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Walls_ClassRoom07.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Walls_ClassRoom08.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Walls_ClassRoom07.mo.004": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Walls_ClassRoom07.mo.005": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Walls_ClassRoomAngle01.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_A"
+      ]
+    },
+    "ST_Walls_ClassRoomAngle01.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_A"
+      ]
+    },
+    "ST_Walls_ClassRoomAngle01.mo.004": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_A"
+      ]
+    },
+    "ST_Walls_ClassRoomAngle01.mo.005": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_A"
+      ]
+    },
+    "ST_Walls_ClassRoom04.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B",
+        "TX_Win_Glass02",
+        "TX_Shaders_Glass"
+      ]
+    },
+    "ST_Walls_ClassRoomAngle01.mo.006": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_A"
+      ]
+    },
+    "ST_Walls_ClassRoom07.mo.006": {
+      "hideRender": false,
+      "materials": [
+        "TX_Walls_Standard03",
+        "TX_Walls_ClassRoomWood01_A",
+        "TX_Walls_ClassRoomWood01_B"
+      ]
+    },
+    "ST_Fab_Carpet01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Fab_Carpet01.002"
+      ]
+    },
+    "Ceiling": {
+      "hideRender": false,
+      "materials": [
+        "ST_Fab_Carpet01.001"
+      ]
+    },
+    "Floor": {
+      "hideRender": false,
+      "materials": [
+        "ST_Fab_Carpet01"
+      ]
+    },
+    "LightBlock": {
+      "hideRender": false,
+      "materials": [
+        "LightBlock"
+      ]
+    },
+    "ST_Furn_Living01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor01.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor01.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor02.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor02.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor02.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor02.mo.004": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor02.mo.005": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor02.mo.006": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor02.mo.007": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_LivingDoor02.mo.008": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Furn_FileCabinet01B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_FileCabinet01B"
+      ]
+    },
+    "ST_Furn_FileCabinet01B_Door01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_FileCabinet01B"
+      ]
+    },
+    "ST_Furn_FileCabinet01B_Door01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_FileCabinet01B"
+      ]
+    },
+    "ST_Furn_CoatRack02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_CoatRack02"
+      ]
+    },
+    "ST_Deco_Plant01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Plant01"
+      ]
+    },
+    "ST_Deco_Plant04B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Plant04B_A",
+        "ST_Deco_Plant04B_B",
+        "ST_Deco_Plant01"
+      ]
+    },
+    "ST_Furn_Chair03.mo": {
+      "hideRender": false,
+      "materials": [
+        "MT_Furn_Chair03"
+      ]
+    },
+    "ST_Furn_DresserProOffice01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01",
+        "TX_Shaders_Glass"
+      ]
+    },
+    "ST_Furn_Chair01.mo": {
+      "hideRender": false,
+      "materials": [
+        "MT_Furn_Chair01"
+      ]
+    },
+    "ST_Furn_DeskProOffice02.mo": {
+      "hideRender": false,
+      "materials": [
+        "MT_Furn_DeskProOffice02"
+      ]
+    },
+    "ST_Furn_FileCabinet01B.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_FileCabinet01B"
+      ]
+    },
+    "ST_Furn_FileCabinet01B_Door01.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_FileCabinet01B"
+      ]
+    },
+    "ST_Furn_FileCabinet01B_Door01.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_FileCabinet01B"
+      ]
+    },
+    "ST_Furn_FileCabinet01B.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_FileCabinet01B"
+      ]
+    },
+    "ST_Furn_FileCabinet01B_Door01.mo.004": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_FileCabinet01B"
+      ]
+    },
+    "ST_Furn_FileCabinet01B_Door01.mo.005": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_FileCabinet01B"
+      ]
+    },
+    "ST_Furn_DresserProOffice02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01",
+        "ST_Furn_DeskProOffice01"
+      ]
+    },
+    "ST_Fab_Curtain05.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Fab_Curtain04"
+      ]
+    },
+    "ST_Fab_Curtain05.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Fab_Curtain04"
+      ]
+    },
+    "ST_Acc_CurtainRods01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_CurtainRods01"
+      ]
+    },
+    "ST_Fab_Curtain07.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Fab_Curtain07"
+      ]
+    },
+    "ST_Furn_CupBoardProOffice02B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_Living01",
+        "ST_Furn_Living01"
+      ]
+    },
+    "ST_Deco_Plant01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Plant01"
+      ]
+    },
+    "ST_Deco_Plant04B.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Plant04B_A",
+        "ST_Deco_Plant04B_B",
+        "ST_Deco_Plant01"
+      ]
+    },
+    "ST_Acc_FileMess01.mo": {
+      "hideRender": false,
+      "materials": [
+        "material_0.004"
+      ]
+    },
+    "ST_Acc_FileMess03.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_FileMess03"
+      ]
+    },
+    "ST_Acc_FileMess02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_FileMess02"
+      ]
+    },
+    "ST_Acc_BooksOld01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01D.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01E.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01E.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01F.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01F.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01F.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01G.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01H.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01I.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01J.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01K.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01K.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01L.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01L.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_Globe01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Globe01_A",
+        "ST_Acc_Globe01_B"
+      ]
+    },
+    "ST_Light_BedSideLamp01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Light_BedSideLamp01",
+        "ST_Light_BedSideLamp01_EMMI"
+      ]
+    },
+    "ST_Tech_Phone01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_Phone01"
+      ]
+    },
+    "ST_Acc_Trashcan01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Trashcan01"
+      ]
+    },
+    "ST_Acc_Trashcan01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Trashcan01"
+      ]
+    },
+    "ST_Tech_Printer01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_Printer01"
+      ]
+    },
+    "ST_Deco_Frame04.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame04"
+      ]
+    },
+    "ST_Deco_Frame05.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame05_A"
+      ]
+    },
+    "ST_Deco_Frame06.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame06_A"
+      ]
+    },
+    "ST_Deco_Frame07.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame07_D"
+      ]
+    },
+    "ST_Deco_Frame07.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame07_C"
+      ]
+    },
+    "ST_Deco_Frame07.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame07_B"
+      ]
+    },
+    "ST_Deco_Frame07.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame07_A"
+      ]
+    },
+    "ST_Deco_Frame06.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame06_B"
+      ]
+    },
+    "ST_Deco_Frame07.mo.004": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame07_E"
+      ]
+    },
+    "ST_Deco_Frame06.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame06_C"
+      ]
+    },
+    "ST_Deco_Frame05.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame05_B"
+      ]
+    },
+    "ST_Acc_Pencils.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Pencils"
+      ]
+    },
+    "ST_Acc_PencilJar01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_PencilJar01"
+      ]
+    },
+    "ST_Papers_KateFiles01B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_KateFiles01_B"
+      ]
+    },
+    "ST_Papers_KateFiles01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_KateFiles01_A",
+        "ST_Papers_KateFiles01_B"
+      ]
+    },
+    "ST_Acc_Vase01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Vase01"
+      ]
+    },
+    "ST_Deco_Vase02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Vase02"
+      ]
+    },
+    "ST_Deco_Vase04.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Vases"
+      ]
+    },
+    "ST_Deco_Vase05.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Vases"
+      ]
+    },
+    "ST_Deco_Vase06.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Vases"
+      ]
+    },
+    "ST_Acc_Vase01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Vase01"
+      ]
+    },
+    "ST_Tech_BathRoomVentil01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_BathRoomVentil01"
+      ]
+    },
+    "ST_Tech_BathRoomVentil01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_BathRoomVentil01"
+      ]
+    },
+    "ST_Deco_Trophies_Footbal.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Trophies"
+      ]
+    },
+    "ST_Deco_Trophies_Geosphere.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Trophies"
+      ]
+    },
+    "ST_Deco_Trophies_Medal.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Trophies"
+      ]
+    },
+    "ST_Deco_Trophies_Picture.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Trophies"
+      ]
+    },
+    "ST_Deco_Trophies_Soccer.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Trophies"
+      ]
+    },
+    "ST_Deco_Trophies_Star.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Trophies"
+      ]
+    },
+    "ST_Food_SodaCan01A.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Food_SodaCan01A"
+      ]
+    },
+    "ST_Pipe_ElectricBoxWire01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Pipe_ElectricBoxWire01"
+      ]
+    },
+    "ST_Pipe_ElectricBox02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Pipe_ElectricBoxWire01"
+      ]
+    },
+    "ST_Acc_CardBox01B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_CardBox01B"
+      ]
+    },
+    "ST_Acc_CardBox03.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_CardBox03"
+      ]
+    },
+    "ST_Acc_CardBox03B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_CardBox03"
+      ]
+    },
+    "ST_Deco_Frame07.mo.005": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Frame07_E",
+        "ST_Deco_Trophies"
+      ]
+    },
+    "ST_Deco_Vase06.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Vases"
+      ]
+    },
+    "ST_Acc_CardBox01B.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_CardBox01B"
+      ]
+    },
+    "ST_Acc_ShoesBox01B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_ShoesBox01B"
+      ]
+    },
+    "ST_Acc_ShoesBox01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_ShoesBox01"
+      ]
+    },
+    "ST_Acc_ShoesBox01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_ShoesBox01"
+      ]
+    },
+    "ST_Acc_ShoesBox01.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_ShoesBox01B"
+      ]
+    },
+    "ST_Acc_CardBox01B.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_CardBox01B"
+      ]
+    },
+    "ST_Acc_PictureBox01.mo": {
+      "hideRender": false,
+      "materials": [
+        "material_0.009"
+      ]
+    },
+    "ST_Papers_TeachersMailBox02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_TeachersMailBox"
+      ]
+    },
+    "ST_Papers_TeachersMailBox03.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_TeachersMailBox"
+      ]
+    },
+    "ST_Papers_TeachersMailBox04.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_TeachersMailBox"
+      ]
+    },
+    "ST_Papers_TeachersMailBox05.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_TeachersMailBox"
+      ]
+    },
+    "ST_Papers_TeachersMailBox06.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_TeachersMailBox"
+      ]
+    },
+    "ST_Papers_TeachersMailBox08.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_TeachersMailBox"
+      ]
+    },
+    "ST_Papers_TeachersMailBox09.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_TeachersMailBox"
+      ]
+    },
+    "ST_Papers_CarRepairBill01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_CarRepairBill01"
+      ]
+    },
+    "ST_Papers_ScienceBook01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_ScienceBook01"
+      ]
+    },
+    "ST_Papers_SurvivalBook01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_SurvivalBook01"
+      ]
+    },
+    "ST_Papers_CarRepairBill01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_CarRepairBill01"
+      ]
+    },
+    "ST_Post_PaperStack01C.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Post_PaperStack01D"
+      ]
+    },
+    "ST_Post_PaperStack01D.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Post_PaperStack01D"
+      ]
+    },
+    "ST_Post_PaperStack01E.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Post_PaperStack01D"
+      ]
+    },
+    "ST_Acc_FileFolder01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_FileFolder01"
+      ]
+    },
+    "ST_Papers_Folders01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_Folders"
+      ]
+    },
+    "ST_Papers_Folders02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_Folders"
+      ]
+    },
+    "ST_Papers_Folders03.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_Folders"
+      ]
+    },
+    "ST_Papers_Folders04.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_Folders"
+      ]
+    },
+    "ST_Papers_Folders01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_Folders"
+      ]
+    },
+    "ST_Papers_Folders02.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_Folders"
+      ]
+    },
+    "ST_Acc_CardBox01B.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_CardBox01B"
+      ]
+    },
+    "ST_Acc_ShoppingBag01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_ShoppingBag01"
+      ]
+    },
+    "ST_Acc_PencilJar01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_PencilJar01"
+      ]
+    },
+    "ST_Acc_CardBox01B.mo.004": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_CardBox01B"
+      ]
+    },
+    "ST_Papers_WomensMagazine04.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_WomensMagazine04"
+      ]
+    },
+    "ST_Acc_Books01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Books01"
+      ]
+    },
+    "ST_Acc_Books01B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Books01"
+      ]
+    },
+    "ST_Acc_Books01C.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Books01"
+      ]
+    },
+    "ST_Acc_Books01D.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Books01"
+      ]
+    },
+    "ST_Deco_Vase02.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_Vase02"
+      ]
+    },
+    "ST_Acc_Books01C.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Books01"
+      ]
+    },
+    "ST_Food_BottleWhisky01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Food_BottleWhisky01"
+      ]
+    },
+    "ST_Food_WhiskyGlass01B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Food_WhiskyGlass01B"
+      ]
+    },
+    "ST_Acc_BooksOld01.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01B.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01D.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01I.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01J.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01D.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01D.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01D.mo.004": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01I.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01B.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_BooksOld01J.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Acc_RingBinder02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder01"
+      ]
+    },
+    "ST_Acc_RingBinder03.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder01"
+      ]
+    },
+    "ST_Acc_RingBinder04.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder04"
+      ]
+    },
+    "ST_Acc_RingBinder04B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder04"
+      ]
+    },
+    "ST_Acc_RingBinder04C.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder04B"
+      ]
+    },
+    "ST_Acc_RingBinder04.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder04"
+      ]
+    },
+    "ST_Acc_RingBinder04.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder04B"
+      ]
+    },
+    "ST_Acc_RingBinder04B.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder04"
+      ]
+    },
+    "ST_Acc_RingBinder01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder01"
+      ]
+    },
+    "ST_Tech_FireDetector01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_FireDetector01"
+      ]
+    },
+    "ST_Acc_RingBinder02.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder01"
+      ]
+    },
+    "ST_Acc_RingBinder02.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder01"
+      ]
+    },
+    "ST_Acc_RingBinder02.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder01"
+      ]
+    },
+    "ST_Acc_RingBinder02.mo.004": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder01"
+      ]
+    },
+    "ST_Acc_RingBinder02.mo.005": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder01"
+      ]
+    },
+    "ST_Acc_BooksOld01E.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_BooksOld"
+      ]
+    },
+    "ST_Tech_Clim01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_Clim01"
+      ]
+    },
+    "ST_Tech_Clim02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_Clim02"
+      ]
+    },
+    "ST_Doors_Interior01.mo": {
+      "hideRender": false,
+      "materials": [
+        "material_0.003",
+        "material_1.003"
+      ]
+    },
+    "ST_Tech_USSocket02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_USSocket02"
+      ]
+    },
+    "ST_Acc_PhotoFile01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_PhotoFile01"
+      ]
+    },
+    "ST_Tech_ElectricCableProOffice02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_ElectricCableProOffice01"
+      ]
+    },
+    "ST_Tech_ElectricCableProOffice03.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_ElectricCableProOffice01"
+      ]
+    },
+    "ST_Tech_VentilGrid01.mo": {
+      "hideRender": false,
+      "materials": [
+        "material_0.001"
+      ]
+    },
+    "ST_Acc_Agenda01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Agenda01"
+      ]
+    },
+    "ST_Acc_DeskBlotter01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_DeskBlotter01"
+      ]
+    },
+    "ST_Furn_ChairProOffice01.mo": {
+      "hideRender": false,
+      "materials": [
+        "MT_Furn_ChairProOffice01"
+      ]
+    },
+    "ST_Furn_ChairProOffice01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "MT_Furn_ChairProOffice01"
+      ]
+    },
+    "ST_Furn_DeskProOffice01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_DeskProOffice01"
+      ]
+    },
+    "ST_Furn_DeskProOfficeDrawer01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_DeskProOffice01"
+      ]
+    },
+    "ST_Furn_DeskProOfficeDrawer01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_DeskProOffice01"
+      ]
+    },
+    "ST_Furn_DeskProOfficeDrawer01.mo.002": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_DeskProOffice01"
+      ]
+    },
+    "ST_Tech_ComputerKeyboard01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_ComputerKeyboard01"
+      ]
+    },
+    "ST_Tech_ComputerScreen01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_ComputerScreen01_A",
+        "ST_Tech_ComputerScreen01_B"
+      ]
+    },
+    "ST_Tech_ComputerTower01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_ComputerTower01"
+      ]
+    },
+    "ST_Tech_Phone01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_Phone01"
+      ]
+    },
+    "ST_Tech_ElectricCableProOffice01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_ElectricCableProOffice01"
+      ]
+    },
+    "ST_Food_CoffeeCup02.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Food_CoffeeCup02"
+      ]
+    },
+    "ST_Food_Glass01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Food_Glass01"
+      ]
+    },
+    "ST_Acc_RingBinder01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_RingBinder01"
+      ]
+    },
+    "ST_Acc_Agenda01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Agenda01"
+      ]
+    },
+    "ST_Deco_StuffedBird01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Deco_StuffedBird01"
+      ]
+    },
+    "ST_Tech_DVD01B.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_DVD01B"
+      ]
+    },
+    "ST_Acc_Notes.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Acc_Notes"
+      ]
+    },
+    "ST_Light_LampDesk03.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Light_LampDesk03",
+        "ST_Light_LampDesk03_EMMI"
+      ]
+    },
+    "ST_Furn_DeskProOfficeDrawer01.mo.003": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_DeskProOffice01"
+      ]
+    },
+    "ST_Furn_DeskProOfficeDrawer01.mo.004": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_DeskProOffice01"
+      ]
+    },
+    "ST_Furn_DeskProOfficeDrawer01.mo.005": {
+      "hideRender": false,
+      "materials": [
+        "ST_Furn_DeskProOffice01"
+      ]
+    },
+    "SK_Furn_ExecutiveSeat01.mo": {
+      "hideRender": false,
+      "materials": [
+        "MT_Furn_ExecutiveSeat01"
+      ]
+    },
+    "ST_Papers_GrantPetition01.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_GrantPetition01"
+      ]
+    },
+    "ST_Papers_GrantPetition01.mo.001": {
+      "hideRender": false,
+      "materials": [
+        "ST_Papers_GrantPetition01",
+        "ST_Papers_GrantPetition01_B"
+      ]
+    },
+    "ST_Tech_Tablet01C.mo": {
+      "hideRender": false,
+      "materials": [
+        "ST_Tech_Tablet01C"
+      ]
+    }
+  }
+}

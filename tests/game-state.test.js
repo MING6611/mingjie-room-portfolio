@@ -1,0 +1,7 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validProgress,collectClue,canInvestigate,papersCleared,timelineCorrect,connectionCorrect} from '../dist/game-state.js';
+test('damaged or skipped saved progress does not unlock later evidence',()=>{assert.deepEqual(validProgress(null),[]);assert.deepEqual(validProgress(['contact']),[]);assert.deepEqual(validProgress(['about','honors','contact']),['about']);assert.deepEqual(validProgress(['about','about','work']),['about','work'])});
+test('clues unlock sequentially and rereading does not duplicate progress',()=>{let found=[];assert.equal(canInvestigate('contact',found),false);assert.deepEqual(collectClue('work',found),[]);for(const id of ['about','work','honors','skills','contact']){assert.equal(canInvestigate(id,found),true);found=collectClue(id,found);assert.deepEqual(collectClue(id,found),found)}assert.equal(found.length,5)});
+test('both paper covers must move before revealing evidence',()=>{assert.equal(papersCleared([{x:140,y:0},{x:0,y:0}]),false);assert.equal(papersCleared([{x:140,y:0},{x:-140,y:0}]),true)});
+test('timeline and wiring reject incorrect solutions',()=>{assert.equal(timelineCorrect([0,1,3,2]),false);assert.equal(timelineCorrect([0,1,2]),false);assert.equal(timelineCorrect([0,1,2,3]),true);assert.equal(connectionCorrect(0,1),false);assert.equal(connectionCorrect(2,2),true);assert.equal(connectionCorrect(null,null),false);assert.equal(connectionCorrect(9,9),false)});
