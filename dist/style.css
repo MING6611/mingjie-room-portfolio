@@ -13,3 +13,9 @@ body.paused #scene,body.paused .game-ui,body.paused header,body.paused #intro,bo
 .paper .scribble{font-size:21px;white-space:nowrap;line-height:1.2;margin-top:12px}@media(max-width:700px){.paper .scribble{font-size:18px}}
 /* Preserve the source room's color and light. No blanket tint on the 3D render. */
 #scene canvas{filter:none}.grade{background:linear-gradient(90deg,#080b0ebd 0%,#080b0e50 24%,transparent 58%),linear-gradient(0deg,#070a0db3,transparent 25%,transparent 84%,#070a0d60)}body.playing .grade{opacity:.3}
+
+/* Replay stays discoverable in the room and in every investigation. */
+.top-meta .replay-button{width:auto;min-height:36px;padding:0 12px;font:11px var(--font);letter-spacing:1px;color:var(--cyan);background:#10232dd9;border-color:#9de8dc66}
+.inspection-actions{display:flex;align-items:center;gap:20px}
+#replay-inspection{color:var(--cyan);white-space:nowrap}
+@media(max-width:700px){.top-meta{gap:10px}.top-meta .replay-button{padding:0 8px;font-size:10px;letter-spacing:0}.inspection-top{gap:10px;flex-wrap:wrap}.inspection-actions{gap:15px;margin-left:auto}}

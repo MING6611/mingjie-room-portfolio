@@ -2,7 +2,7 @@
 <body><main id="experience">
 <div id="scene" aria-label="办公室探索场景"></div><div class="grade"></div><div class="grain"></div><div id="markers"></div>
 <div class="letterbox top"></div><div class="letterbox bottom"></div>
-<header><a id="brand" href="#" aria-label="返回游戏标题"><span class="brand-glyph">◈</span><span>未完的档案<small>THE UNFINISHED ARCHIVE</small></span></a><div class="top-meta"><span>JIAMINGJIE / 个人探索档案</span><button id="settings" aria-label="游戏设置">☷</button></div></header>
+<header><a id="brand" href="#" aria-label="返回游戏标题"><span class="brand-glyph">◈</span><span>未完的档案<small>THE UNFINISHED ARCHIVE</small></span></a><div class="top-meta"><span>JIAMINGJIE / 个人探索档案</span><button id="replay-anytime" class="replay-button" title="清空线索进度，重新游玩">↺ 重新游玩</button><button id="settings" aria-label="游戏设置">☷</button></div></header>
 <section id="intro"><div class="chapter"><i></i> 一场关于「我」的微型探索</div><h1>未完的<br><span>档案</span><sup>01—05</sup></h1><p>她把故事留在了房间里。<br>翻开、移动、连接。找到线索，也找到她。</p><button id="start" class="begin"><span class="play-triangle">▷</span><span id="start-label">进入房间</span><span>↗</span></button><div class="intro-meta">约 5 分钟 <i></i> 轻解谜 <i></i> 自动保存进度</div></section>
 <div class="title-side"><span>EVERY OBJECT</span><span>HOLDS A STORY.</span><div>一个房间 · 五份档案 · 贾明洁</div></div>
 <section id="mission" class="game-ui" aria-label="当前任务"><div class="mission-top"><span class="mini-diamond">◇</span><span id="chapter-label">CHAPTER 01</span><span class="live-dot"></span></div><h2 id="mission-title">找到桌上的手记</h2><p id="mission-copy">有一页文字，被压在散落的纸张下面。</p><button id="locate">定位物件 <span>↗</span></button></section>
@@ -14,6 +14,6 @@
 <div id="hint-box" hidden role="status"><div><span id="hint-level">提示 01 / 03</span><button id="dismiss-hint" aria-label="关闭提示">×</button></div><p id="hint-text"></p><button id="more-hint">再具体一点 ↗</button></div>
 <div id="toast" role="status"></div>
 <footer><span>AN INTERACTIVE PORTRAIT</span><span>JIAMINGJIE © 2026</span></footer>
-<section id="inspection" hidden role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-top"><span id="inspection-kicker">OBJECT 01 / INVESTIGATE</span><button id="close-inspection" aria-label="退出物件调查">返回房间 <kbd>Esc</kbd> ×</button></div><div id="inspection-body"></div></section>
+<section id="inspection" hidden role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-top"><span id="inspection-kicker">OBJECT 01 / INVESTIGATE</span><div class="inspection-actions"><button id="replay-inspection" title="清空线索进度，重新游玩">↺ 重新游玩</button><button id="close-inspection" aria-label="退出物件调查">返回房间 <kbd>Esc</kbd> ×</button></div></div><div id="inspection-body"></div></section>
 <section id="settings-panel" hidden role="dialog" aria-modal="true" aria-labelledby="settings-title"><button id="close-settings" class="close-x" aria-label="关闭设置">×</button><p class="eyebrow">PAUSE / 暂停探索</p><h2 id="settings-title">按你的节奏。</h2><button id="motion" class="setting-row" aria-pressed="false">减少镜头运动 <span>关闭</span></button><button id="restart" class="setting-row">重新开始探索 <span>↺</span></button><p id="restart-note">进度会保存在此浏览器。重新开始只清除本游戏的收集记录。</p><button id="resume" class="solid">继续探索 →</button></section>
 </main><noscript>请启用 JavaScript 进行探索。联系邮箱：1572074287@qq.com。</noscript><script type="module" src="app.js"></script></body></html>
