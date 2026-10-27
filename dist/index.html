@@ -1,10 +1,30 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1119"><meta name="description" content="一场关于贾明洁的探索：移动纸张、整理时间线、接通终端，找回五份个人档案。"><title>未完的档案 — 贾明洁</title><link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script></head>
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1119"><meta name="description" content="一场关于贾明洁的探索：移动纸张、整理时间线、接通终端，找回五份个人档案。"><title>未完的档案 — 贾明洁</title><link rel="preload" href="assets/fonts/PinyonScript-Regular.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="assets/fonts/CormorantGaramond.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="opening.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script></head>
 <body><main id="experience">
 <div id="scene" aria-label="办公室探索场景"></div><div class="grade"></div><div class="grain"></div><div id="markers"></div>
 <div class="letterbox top"></div><div class="letterbox bottom"></div>
 <header><a id="brand" href="#" aria-label="返回游戏标题"><span class="brand-glyph">◈</span><span>未完的档案<small>THE UNFINISHED ARCHIVE</small></span></a><div class="top-meta"><span>JIAMINGJIE / 个人探索档案</span><button id="replay-anytime" class="replay-button" title="清空线索进度，重新游玩">↺ 重新游玩</button><button id="settings" aria-label="游戏设置">☷</button></div></header>
-<section id="intro"><div class="chapter"><i></i> 一场关于「我」的微型探索</div><h1>未完的<br><span>档案</span><sup>01—05</sup></h1><p>她把故事留在了房间里。<br>翻开、移动、连接。找到线索，也找到她。</p><button id="start" class="begin"><span class="play-triangle">▷</span><span id="start-label">进入房间</span><span>↗</span></button><div class="intro-meta">约 5 分钟 <i></i> 轻解谜 <i></i> 自动保存进度</div></section>
-<div class="title-side"><span>EVERY OBJECT</span><span>HOLDS A STORY.</span><div>一个房间 · 五份档案 · 贾明洁</div></div>
+<section id="intro" aria-label="游戏标题菜单">
+<div class="title-composition">
+<p class="title-overline">A PERSONAL MYSTERY <span>·</span> BY MINGJIE JIA</p>
+<div class="title-lockup">
+<span class="title-the">THE</span>
+<h1 aria-label="The Unfinished Archive · 未完的档案"><span class="title-line title-first"><span class="title-initial dissolve-ink">U</span><span class="title-letters dissolve-ink">nfinished</span></span><span class="title-line title-second"><span class="title-initial dissolve-ink">A</span><span class="title-letters dissolve-ink">rchive</span></span></h1>
+<svg class="title-flourish" viewBox="0 0 600 100" aria-hidden="true"><path d="M40 50C-10 15 30-10 62 24S80 99 159 66C250 22 396 34 462 51S560 90 566 52C570 23 530 25 538 45M133 73C251 42 361 45 450 57"/><path d="M515 2v24m-9-12h18M91 22v16m-6-8h12"/></svg>
+<span class="title-star star-one" aria-hidden="true">✧</span><span class="title-star star-two" aria-hidden="true">✧</span>
+</div>
+<p class="title-chinese">未 完 的 档 案</p>
+<p class="title-tagline">每件旧物，都藏着一段关于我的故事。</p>
+</div>
+<nav class="title-menu" aria-label="开始游戏">
+<p class="menu-caption">THE STORY AWAITS</p>
+<button id="start" class="title-menu-item primary"><span class="menu-diamond" aria-hidden="true">◇</span><span id="start-label">开启故事</span><small id="start-english">BEGIN</small></button>
+<button id="title-restart" class="title-menu-item" hidden><span class="menu-diamond" aria-hidden="true">◇</span><span>从头开始</span><small>NEW GAME</small></button>
+<button id="title-settings" class="title-menu-item"><span class="menu-diamond" aria-hidden="true">◇</span><span>游戏设置</span><small>OPTIONS</small></button>
+<div class="menu-rule"></div><p class="menu-note">探索房间 · 解开谜题 · 认识我<br><span>约 5 分钟 / 进度自动保存</span></p>
+</nav>
+<div class="opening-edition"><span>VOL. I</span><i></i><span>FIVE OBJECTS. ONE STORY.</span></div>
+</section>
+<canvas id="title-dust" aria-hidden="true"></canvas>
 <section id="mission" class="game-ui" aria-label="当前任务"><div class="mission-top"><span class="mini-diamond">◇</span><span id="chapter-label">CHAPTER 01</span><span class="live-dot"></span></div><h2 id="mission-title">找到桌上的手记</h2><p id="mission-copy">有一页文字，被压在散落的纸张下面。</p><button id="locate">定位物件 <span>↗</span></button></section>
 <div class="coordinates game-ui"><span>ROOM 01</span><div class="compass">W <i></i> N <i></i> E</div><small>调查中 / INVESTIGATING</small></div>
 <div id="loading"><span class="loader"></span><span id="load-text">正在准备房间</span></div>
