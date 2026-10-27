@@ -7,12 +7,8 @@ export function dissolveTitle(reduced){
   canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.scale(dpr,dpr);
   const mask=document.createElement('canvas');mask.width=w;mask.height=h;
   const ink=mask.getContext('2d',{willReadFrequently:true});if(!ink)return Promise.resolve();
-  ink.fillStyle='#fff';ink.textBaseline='middle';
-  document.querySelectorAll('.dissolve-ink').forEach(el=>{
-    const rect=el.getBoundingClientRect(),style=getComputedStyle(el);
-    ink.font=`${style.fontVariant} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
-    ink.fillText(el.textContent,rect.left,rect.top+rect.height*.55);
-  });
+  const art=document.querySelector('#title-art');
+  if(art?.complete&&art.naturalWidth){const r=art.getBoundingClientRect();ink.drawImage(art,r.left,r.top,r.width,r.height)}
   const pixels=ink.getImageData(0,0,w,h).data,points=[];
   for(let y=0;y<h;y+=5)for(let x=0;x<w;x+=5){
     if(pixels[(y*w+x)*4+3]>100&&Math.random()>.35)points.push({x,y,vx:20+Math.random()*65,vy:12+Math.random()*55,size:.4+Math.random()*.9,delay:Math.random()*.3,phase:Math.random()*6.28});
