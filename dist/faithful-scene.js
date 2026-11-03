@@ -17,7 +17,7 @@ export async function loadFaithfulScene(scene,renderer,onProgress){
  light.name=source.name;scene.add(light);lights.push(light);
  }
  // Low-level indirect illumination approximates the source's environment bounce.
- const probe=await new HDRLoader().loadAsync('assets/room-probe.hdr');probe.mapping=THREE.EquirectangularReflectionMapping;scene.environment=probe;scene.environmentIntensity=.65;
+ const probe=await new HDRLoader().loadAsync('assets/room-probe.hdr');probe.mapping=THREE.EquirectangularReflectionMapping;scene.environment=probe;scene.environmentIntensity=.82;
  const root=gltf.scene;
  root.traverse(o=>{if(!o.isMesh)return;const mats=Array.isArray(o.material)?o.material:[o.material];o.castShadow=true;o.receiveShadow=true;for(const m of mats){
  if(m.map)m.map.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
