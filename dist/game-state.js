@@ -5,6 +5,7 @@ export function validProgress(value){
  return clean.filter(id=>id!=='contact'||ORDER.slice(0,4).every(key=>clean.includes(key)));
 }
 export function terminalReady(found){const clean=validProgress(found);return ORDER.slice(0,4).every(id=>clean.includes(id))}
+export function resumeReady(found){const clean=validProgress(found);return ORDER.every(id=>clean.includes(id))}
 // The computer is always inspectable; only its password form requires the four records.
 export function canInvestigate(id,found){return ORDER.includes(id)}
 export function collectClue(id,found){const clean=validProgress(found);if(!ORDER.includes(id)||clean.includes(id)||(id==='contact'&&!terminalReady(clean)))return clean;return [...clean,id]}

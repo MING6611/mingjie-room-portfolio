@@ -1,0 +1,85 @@
+body.portfolio-view #inspection {
+ inset:0;
+ padding:68px 5vw 24px;
+ background:#100d09db;
+ backdrop-filter:blur(4px);
+}
+body.portfolio-view #guidance { visibility:hidden }
+body.portfolio-view #inspection-body { height:100%; overscroll-behavior:contain }
+.portfolio-reader {
+ display:grid;
+ justify-items:center;
+ gap:16px;
+ margin:auto;
+ color:#d8c8ad;
+}
+.portfolio-reader h2 {
+ margin:0;
+ font:400 1.125rem/1.5 "Songti SC",serif;
+ letter-spacing:2px;
+}
+.portfolio-page {
+ position:relative;
+ width:min(100%,1120px,max(320px,calc((100svh - 138px) * 1.6)));
+ aspect-ratio:8/5;
+ margin:0;
+ background:#171411;
+ box-shadow:0 10px 35px #0008;
+}
+.portfolio-page img { display:block; width:100%; height:100%; object-fit:contain }
+.portfolio-error {
+ position:absolute;
+ inset:0;
+ align-content:center;
+ padding:18px;
+ text-align:center;
+ background:#171411;
+ pointer-events:none;
+}
+.portfolio-turn {
+ position:absolute;
+ inset-block:0;
+ width:50%;
+ padding:0;
+ border:0;
+ background:transparent;
+ cursor:pointer;
+ touch-action:manipulation;
+}
+.portfolio-turn-prev { left:0 }
+.portfolio-turn-next { right:0 }
+.portfolio-turn[aria-disabled=true] { cursor:default }
+.portfolio-turn:focus-visible { outline:1px solid #d8c8ad; outline-offset:-4px }
+
+.portfolio-turn-next[aria-disabled=false]::before,
+.portfolio-turn-next[aria-disabled=false]::after {
+ content:"";
+ position:absolute;
+ top:50%;
+ right:15%;
+ border-radius:50%;
+ transform:translate(50%,-50%);
+ pointer-events:none;
+}
+.portfolio-turn-next[aria-disabled=false]::before {
+ width:32px;
+ height:32px;
+ border:1px solid #e4b96e;
+ background:#2b2118e6;
+ box-shadow:0 0 0 2px #16100ed9,0 0 15px 3px #e2ad5c70;
+}
+.portfolio-turn-next[aria-disabled=false]::after {
+ width:12px;
+ height:12px;
+ background:#fff0c8;
+ box-shadow:0 0 7px 2px #eeb259ba,0 0 13px 3px #d99b5090;
+}
+@media(prefers-reduced-motion:no-preference) {
+ body:not(.reduced-motion) .portfolio-turn-next[aria-disabled=false]::before {
+  animation:portfolio-cue 2.4s ease-in-out infinite alternate;
+ }
+}
+@keyframes portfolio-cue {
+ from { box-shadow:0 0 0 2px #16100ed9,0 0 12px 2px #e2ad5c66 }
+ to { box-shadow:0 0 0 2px #16100ed9,0 0 20px 5px #e2ad5c8c }
+}

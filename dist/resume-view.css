@@ -1,0 +1,24 @@
+/* One actual resume page in the study, with a quiet language cross-fade. */
+/* The transparent header must not swallow clicks on records or the close action. */
+body.playing header{pointer-events:none}
+body.playing header a,body.playing header button{pointer-events:auto}
+body.resume-view #inspection{inset:0;padding:84px 5vw 26px;background:#100e0bc9;backdrop-filter:blur(4px)}
+body.resume-view #guidance{opacity:0;pointer-events:none}
+body.resume-view #inspection-body{height:100%;overflow:auto;overscroll-behavior:contain}
+.resume-reader{--resume-page-width:clamp(240px,calc(70.71svh - 148px),650px);width:100%;min-height:100%;margin:0 auto;color:#c2b49a}
+.resume-reader-toolbar{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:var(--resume-page-width);margin:0 auto 19px;font:12px "Songti SC",serif;letter-spacing:1px}
+.resume-reader-toolbar h2{margin:0;font:14px "Songti SC",serif;font-weight:400;letter-spacing:3px;color:#c9bca3;white-space:nowrap}
+.resume-zoom{display:flex;align-items:center;gap:10px}.resume-zoom button{font:12px "Songti SC",serif;color:#bcae93;padding:7px 12px;border:1px solid #a494753b;background:#211b1280;white-space:nowrap}.resume-zoom button:hover{color:#eadcc1!important;border-color:#c2aa7b80}
+.resume-pages{position:relative;width:100%;max-width:var(--resume-page-width);margin:0 auto;padding-bottom:14px}
+.resume-language{display:flex;justify-content:space-between;margin:0 0 12px;font:10px "Songti SC",serif;letter-spacing:2px;color:#b4a58b}
+.resume-language span{font:9px Georgia,serif;color:#92856e;letter-spacing:2px}
+.resume-sheet{position:relative;display:block;isolation:isolate;width:100%;padding:0;border:0;border-radius:0;aspect-ratio:1697/2400;background:#fff;box-shadow:0 10px 35px #0006;cursor:pointer;overflow:hidden;touch-action:pan-x pan-y}
+.resume-sheet:hover{background:#fff}.resume-sheet:focus-visible{outline:1px solid #cbb689;outline-offset:6px}
+.resume-image{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none;transition:opacity 700ms cubic-bezier(.4,0,.2,1);will-change:opacity}
+.resume-chinese{opacity:1}.resume-english{opacity:0}.resume-sheet.is-english .resume-chinese{opacity:0}.resume-sheet.is-english .resume-english{opacity:1}
+.resume-switch-hint{position:absolute;left:calc(100% + 30px);top:46%;width:120px;display:flex;flex-direction:column;gap:9px;font:12px/1.8 "Songti SC",serif;letter-spacing:2px;color:#b4a58b;pointer-events:none}
+.resume-switch-hint span:first-child{font-size:10px;color:#8f816b;letter-spacing:3px}
+.resume-reader.zoomed{--resume-page-width:820px;width:max(100%,960px);padding:0 20px}
+.resume-reader.zoomed .resume-switch-hint{position:static;width:auto;flex-direction:row;justify-content:center;align-items:center;margin:18px 0 0}
+@media(max-width:700px){body.resume-view #inspection{padding:76px 17px 20px}.resume-reader{--resume-page-width:clamp(220px,calc(70.71svh - 160px),520px)}.resume-reader-toolbar{gap:10px;margin-bottom:15px}.resume-reader-toolbar h2{font-size:12px;letter-spacing:1px}.resume-zoom button{font-size:10px;padding:7px}.resume-language{font-size:9px;margin-bottom:10px}.resume-language span{font-size:8px}.resume-switch-hint{position:static;width:auto;flex-direction:row;justify-content:center;align-items:center;gap:12px;margin:14px 0 0;font-size:10px;line-height:1.5}.resume-switch-hint span:first-child{font-size:9px;letter-spacing:2px}.resume-reader.zoomed{width:900px}}
+@media(prefers-reduced-motion:reduce){.resume-image{transition:none}}

@@ -92,3 +92,13 @@ body:not(.playing) #collection,body.inspecting #collection,body.ending-open #col
 .portrait-record figcaption{color:#bda582}.portrait-record h2{font:25px/1.8 "Songti SC",serif;font-weight:400}.portrait-record p{font:12px/2 "Songti SC",serif}.portrait-record .eyebrow{font-size:9px;color:#94836a}
 @media(max-width:700px){#collection{top:12px;gap:12px;height:44px;padding:0 7px}#collection-icons{gap:10px}.collection-record{width:24px;min-width:24px;height:38px}.collection-record svg{width:21px;height:21px}.collection-record:after{left:11px}.collection-record .record-name{font-size:9px;top:42px}#collection-count{font-size:9px;padding-left:12px}.dossier-records{display:none}.prerequisite-screen h2{font-size:20px;letter-spacing:2px}.prerequisite-screen>p{font-size:11px}.portrait-record{flex-direction:column;gap:15px;padding:0}.portrait-record img{max-width:80%;max-height:60%;height:auto;min-height:0}.portrait-record figcaption{text-align:center}.portrait-record h2{font-size:19px;margin:4px}.portrait-record p{margin:5px;font-size:10px}.portrait-record .prerequisite-return{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){.collection-record.just-found{animation:none}}
+
+/* Music stays in the existing menu; keep the study view free of extra controls. */
+#settings-panel{max-height:calc(100svh - 60px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#79694e transparent}
+.music-settings{border-bottom:1px solid #816b4738;padding-bottom:12px}
+.music-settings .setting-row{border:0;padding-bottom:12px}
+.music-volume-row{display:flex;align-items:center;gap:13px;font:11px "Songti SC",serif;color:#a6926e}
+.music-volume-row label{min-width:26px}.music-volume-row input{flex:1;min-width:0;height:18px;accent-color:#a08b60;cursor:pointer}.music-volume-row input:disabled{opacity:.35;cursor:default}.music-volume-row output{font:10px Georgia,serif;color:#b7a27c;min-width:31px;text-align:right}
+#music-status{font:9px/1.8 "Songti SC",serif;color:#9a896b;margin:8px 0 0}
+.music-credit{font:9px/1.8 "Songti SC",serif;color:#8d7e65;margin-top:5px}.music-credit summary{cursor:pointer;width:max-content;max-width:100%}.music-credit p{font:9px/1.8 "Songti SC",serif;margin:5px 0 0;color:#a59270}.music-credit a{border-bottom:1px solid #8b78543d}
+@media(max-width:700px){#settings-panel{max-height:calc(100svh - 36px);padding:28px 26px}.music-volume-row{font-size:10px}.music-credit,#music-status{font-size:9px}}
